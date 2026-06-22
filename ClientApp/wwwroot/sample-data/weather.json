@@ -1,0 +1,27 @@
+[
+  {
+    "date": "2026-01-07",
+    "temperatureC": 0,
+    "summary": "Freezing"
+  },
+  {
+    "date": "2026-01-08",
+    "temperatureC": 14,
+    "summary": "Cool"
+  },
+  {
+    "date": "2026-01-09",
+    "temperatureC": -17,
+    "summary": "Freezing"
+  },
+  {
+    "date": "2026-01-10",
+    "temperatureC": -16,
+    "summary": "Chill"
+  },
+  {
+    "date": "2026-01-11",
+    "temperatureC": -3,
+    "summary": "Chilly"
+  }
+]
